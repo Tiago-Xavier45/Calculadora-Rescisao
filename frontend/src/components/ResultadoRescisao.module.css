@@ -1,0 +1,102 @@
+.wrapper { animation: fadeUp 0.4s ease; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.title { font-size: 26px; color: var(--text); margin-bottom: 4px; }
+.periodo { font-size: 13px; color: var(--text2); margin-bottom: 1.25rem; }
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.metric {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric.highlight {
+  background: var(--accent-light);
+  border-color: #a8d5be;
+}
+
+.mlabel { font-size: 11px; color: var(--text2); font-weight: 500; letter-spacing: 0.03em; }
+.mvalue { font-size: 18px; font-weight: 600; color: var(--text); }
+.mvalue.big { font-size: 22px; color: var(--accent); }
+.mvalue.neg { color: var(--danger); }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1rem;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text3);
+  margin-bottom: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.row:last-of-type { border-bottom: none; }
+
+.rowLabel { color: var(--text2); }
+.rowValue { font-weight: 500; }
+.pos { color: var(--accent); }
+.neg { color: var(--danger); }
+
+.divider { height: 1px; background: var(--border); margin: 14px 0 0; }
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  border-top: 2px solid var(--text);
+}
+
+.totalValue { color: var(--accent); font-size: 18px; }
+
+.flagsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.flagOk, .flagNo, .flagNeutral {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 99px;
+}
+
+.flagOk { background: var(--accent-light); color: var(--accent); }
+.flagNo { background: var(--danger-light); color: var(--danger); }
+.flagNeutral { background: var(--warn-light); color: var(--warn); }
